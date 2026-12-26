@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #f8faf2;
+    color: #191d18;
+    font-family: 'Lato', 'Noto Sans Devanagari', sans-serif;
+  }
+
+  body {
+    min-height: 100vh;
+    background-color: #f8faf2;
+    color: #191d18;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Poppins', 'Noto Sans Devanagari', sans-serif;
+  }
+
+  :focus-visible {
+    outline: 2px solid #12521e;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
